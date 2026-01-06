@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: black;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #ff69b4; /* Màu chữ chính (Hồng) */
+}
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+#container {
+    z-index: 2;
+    text-align: center;
+    position: relative;
+    width: 100%;
+}
+
+.text-step {
+    display: none; /* Mặc định ẩn, JS sẽ cho hiện lên */
+    font-size: 10rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px #ff69b4, 0 0 20px #ff1493;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.huge-text {
+    font-size: 4rem;
+}
+
+.name-text {
+    color: white;
+    text-shadow: 0 0 10px #fff, 0 0 20px #ff69b4;
+}
+
+/* Hiệu ứng trái tim đập */
+.heart-shape {
+    font-size: 5rem;
+    color: #ff1493;
+    text-shadow: 0 0 20px #ff69b4;
+    animation: beat 1s infinite;
+}
+
+.message {
+    font-size: 1.5rem;
+    margin-top: 20px;
+    color: white;
+    text-shadow: 0 0 5px #fff;
+    line-height: 1.5;
+}
+
+/* Animation xuất hiện mờ dần */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* Animation tim đập */
+@keyframes beat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
